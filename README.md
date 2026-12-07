@@ -2,6 +2,10 @@
 
 # Laravel Go GDPR Breaches
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-gdpr-breaches?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-gdpr-breaches/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-gdpr-breaches?style=flat-square)](LICENSE.md)
+
 GDPR personal data breaches (Arts. 33 and 34) for [Laravel for Go](https://go.laravel.com): document every breach (Art. 33(5)), assess its risk, notify the supervisory authority within 72 hours of becoming aware of it (a later notice needs the reasons for the delay), complete a phased notice (Art. 33(4)), communicate a high-risk breach to the data subjects or record why that isn't owed (Art. 34(3)), and list what's overdue (`gdpr:breaches-overdue`).
 
 Go port of [jeffersongoncalves/laravel-gdpr-breaches](https://github.com/jeffersongoncalves/laravel-gdpr-breaches).
